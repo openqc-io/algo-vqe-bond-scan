@@ -1,0 +1,43 @@
+{
+  "slug": "vqe-bond-scan",
+  "name": "VQE - Bond Length Potential Energy Scan",
+  "version": "1.0.0",
+  "author": "openqc-team",
+  "license": "Apache-2.0",
+  "description": "Scan ground state energy across multiple bond lengths to map the potential energy surface. Runs VQE at each geometry point and plots energy vs distance. Requires dynamic Hamiltonian generation at each bond length \u2014 needs a chemistry library to compute molecular integrals.",
+  "owner": "openqc",
+  "scope": "catalog",
+  "access": "open",
+  "implementation_mode": "catalog_synced",
+  "industries": [
+    "chemistry"
+  ],
+  "techniques": [
+    "vqe"
+  ],
+  "difficulty": "intermediate",
+  "computation_model": "gate",
+  "algorithm_type": "vqa",
+  "qubit_count": 4,
+  "tags": [
+    "vqe",
+    "chemistry",
+    "molecular",
+    "potential-energy",
+    "advanced"
+  ],
+  "metadata": {
+    "complexity_classical": "O(G * 2^n) for G geometry points",
+    "complexity_quantum": "O(G * poly(n)) VQE iterations",
+    "year_introduced": 2017,
+    "references": [
+      "https://www.nature.com/articles/nature23879"
+    ]
+  },
+  "status": "coming-soon",
+  "blockers": [
+    "qiskit-nature",
+    "pyscf",
+    "Runnable circuit / template implementation pending."
+  ]
+}
